@@ -21,6 +21,7 @@
 - Hand for this player
 - Selected Cards to discard
 - Play Instructions
+- Points at hand
 
 #Play Button
 - my turn
