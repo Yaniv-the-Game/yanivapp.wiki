@@ -12,3 +12,8 @@ Secondary #FCFC1A
 
 ### Font
 [Gloria Hallelujah](https://fonts.google.com/specimen/Gloria+Hallelujah?category=Handwriting)
+
+
+### Icon Attributions
+<a href="https://icons8.com/icon/84291/morty-smith">Morty Smith icon by Icons8</a>
+<a href="https://icons8.com/icon/57324/rick-sanchez">Rick Sanchez icon by Icons8</a>
